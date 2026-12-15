@@ -1,220 +1,133 @@
-# Hi, I'm Utkarsh Payal 👋
 
-**Full-stack Software Developer** with 2.5+ years of experience building and scaling production-grade web applications. I work across modern frontend frameworks and backend systems, owning features end-to-end from design to deployment — and I love building **peer-to-peer** and **decentralised** systems.
+# Utkarsh Payal
+**Full Stack Software Engineer | 2.5+ Years of Experience**
 
-- 💼 Software Developer at **Fiftyfive Technologies**, Jaipur
-- 🔭 Currently building **LogSense** (AI-powered log observability) and **The Nura Care** (women's-health platform)
-- 🌐 Working with **peer-to-peer networking** — Holesail, HyperDHT, Hyperswarm and the Pear runtime
-- 💬 Ask me about **React, Next.js, TypeScript, Node.js, Express, MongoDB, Docker and AWS**
-- 📫 Reach me at **utkarsh12march2004@gmail.com**
+Full Stack Software Engineer with 2.5+ years of experience building and deploying scalable web applications. Experienced in React, Next.js, TypeScript, Node.js, and cloud infrastructure, with hands-on expertise in system design, API development, and production deployments.
 
-[![Download Resume](https://img.shields.io/badge/Download-Resume-2ea44f?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](Resume.pdf)
+- **Current Role:** Software Developer at Fiftyfive Technologies, Jaipur
+- **Core Expertise:** Full Stack Development, REST APIs, Distributed Systems, Cloud Infrastructure
+- **Currently Working On:** AI-powered observability and healthcare platforms
+- **Special Interests:** Peer-to-peer networking and decentralised systems
 
-## 🚀 Featured Projects
+**Email:** utkarshpayal.dev@gmail.com  
+**Portfolio:** https://utkarshpayal.netlify.app/  
+**LinkedIn:** https://www.linkedin.com/in/utkarsh-payal/  
+**Resume:** [Download Resume](Resume.pdf)
 
-<table>
-<tr><td>
+---
 
-### 🌸 The Nura Care — women's-health platform &nbsp;·&nbsp; [thenura.care](https://thenura.care)
+## Featured Projects
 
-A complete period- and women's-health ecosystem: a cross-platform mobile app, a real-time backend, an admin/clinician workspace, a CMS and an SEO-optimised website.
+### The Nura Care — Healthcare Technology Platform
+[Website](https://thenura.care)
 
-- 📱 **Mobile app** — cycle tracking & predictions, an AI assistant (text + voice), partner view, gynaecologist consultations, document Q&A, habits and reels
-- 💬 **Period Buddy community** — real-time chat over WebSockets and video calls
-- 🩺 **Admin & clinician workspace** — rich-text content authoring, consultations, payouts and referrals
-- ☁️ **Production backend** — REST + WebSocket API with push notifications, file storage and CI/CD on AWS
+Built a cross-platform healthcare ecosystem comprising a mobile application, backend infrastructure, clinician workspace, CMS, and website.
 
-![React Native](https://img.shields.io/badge/React_Native-20232a?logo=react&logoColor=61DAFB)
-![Expo](https://img.shields.io/badge/Expo-1C1E24?logo=expo&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-6DA55F?logo=node.js&logoColor=white)
-![Express](https://img.shields.io/badge/Express-404d59?logo=express&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-4ea94b?logo=mongodb&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-039BE5?logo=firebase&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-FF9900?logo=amazon-aws&logoColor=white)
+- Developed mobile features for cycle tracking, AI assistance, health records, and consultations.
+- Implemented real-time communication using WebSockets and video calling.
+- Built REST APIs, authentication, notifications, and file management.
+- Managed AWS deployment and CI/CD infrastructure.
 
-**Repos:** [period-buddy](https://github.com/utkarshpayal/period-buddy) (app) · [period-buddy-be](https://github.com/utkarshpayal/period-buddy-be) (API) · [period-buddy-content](https://github.com/utkarshpayal/period-buddy-content) (workspace) · [the-nura-care-cms](https://github.com/utkarshpayal/the-nura-care-cms) (CMS) · [The-Nura-website](https://github.com/utkarshpayal/The-Nura-website) (website)
+**Tech:** React Native, Expo, Node.js, Express, MongoDB, Firebase, AWS
 
-</td></tr>
-<tr><td>
+### Hyperrcompute — Decentralised GPU Marketplace
 
-### ⚡ Hyperrcompute — decentralised GPU marketplace
+Built a peer-to-peer compute marketplace that enables users to share and access remote GPU resources.
 
-Rent and share GPU/compute power without a centralised cloud. Providers expose their machines through reverse peer-to-peer tunnels, and users get isolated Docker-based Ubuntu environments with a live browser terminal.
+- Developed isolated Docker-based compute environments.
+- Implemented browser-based terminal access using WebSockets and xterm.js.
+- Integrated peer-to-peer connectivity using HyperDHT and Holesail.
+- Built marketplace workflows, job scheduling, and Stripe payments.
 
-- 🔒 **Isolated environments** — each session runs in its own Docker container, managed via a provider-side API
-- 🖥️ **In-browser terminal** — interactive shell over WebSockets with xterm.js
-- 🌐 **No port forwarding** — machines are reachable over HyperDHT / Holesail tunnels
-- 💳 **Marketplace** — provider & node registration, GPU-based job scheduling and Stripe payments
+**Tech:** React, TypeScript, Node.js, Docker, HyperDHT, Stripe
 
-![Node.js](https://img.shields.io/badge/Node.js-6DA55F?logo=node.js&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-20232a?logo=react&logoColor=61DAFB)
-![Docker](https://img.shields.io/badge/Docker-0db7ed?logo=docker&logoColor=white)
-![HyperDHT](https://img.shields.io/badge/HyperDHT-P2P-8A2BE2)
-![Stripe](https://img.shields.io/badge/Stripe-626CD9?logo=stripe&logoColor=white)
+### LogSense — AI-Powered Observability Platform
 
-**Repos:** [ComputeMesh](https://github.com/utkarshpayal/ComputeMesh) (backend) · [serverside-of-hyperrcompute](https://github.com/utkarshpayal/serverside-of-hyperrcompute) (provider agent) · [pear-gpu](https://github.com/utkarshpayal/pear-gpu) (P2P host manager) · [stripe-payment-BE](https://github.com/utkarshpayal/stripe-payment-BE) (payments) · [Nodeflare-FE](https://github.com/utkarshpayal/Nodeflare-FE) (website)
+Developing an observability platform that transforms application logs into actionable insights.
 
-</td></tr>
-<tr><td>
+- Built log exploration, tracing, metrics, and analytics dashboards.
+- Developed semantic log search using pgvector and Ollama.
+- Created Node.js SDKs with Express middleware, batching, and data redaction.
+- Implemented AI-generated system health reports.
 
-### 🕳️ Holesail — truly peer-to-peer proxy for TCP & UDP
+**Tech:** Next.js, TypeScript, Fastify, PostgreSQL, pgvector, Ollama
 
-Contributor to [**holesail/holesail**](https://github.com/holesail/holesail) ⭐ — a Node.js package that tunnels any localhost port to global access, with no port forwarding, servers or configuration.
+### Holesail — Peer-to-Peer Networking
+[GitHub Repository](https://github.com/holesail/holesail)
 
-- 🔗 **Peer-to-peer connectivity** without exposing IP addresses, working through firewalls and NAT
-- 🧱 **Client-server tunnelling** of localhost ports over HyperDHT
-- 🧩 Powers my other projects — Hyperrcompute and Dev Connect are built on top of it
+Contributed to an open-source peer-to-peer networking package for exposing local TCP and UDP services globally.
 
-![Node.js](https://img.shields.io/badge/Node.js-6DA55F?logo=node.js&logoColor=white)
-![HyperDHT](https://img.shields.io/badge/HyperDHT-P2P-8A2BE2)
-![React](https://img.shields.io/badge/React-20232a?logo=react&logoColor=61DAFB)
-![Tailwind](https://img.shields.io/badge/Tailwind-38B2AC?logo=tailwind-css&logoColor=white)
+- Implemented peer-to-peer tunnelling using HyperDHT.
+- Enabled connectivity across NATs and firewalls without traditional port forwarding.
+- Used Holesail as the networking foundation for other projects.
 
-**Repos:** [holesail/holesail](https://github.com/holesail/holesail) · [hyper-cmd-lib-net](https://github.com/utkarshpayal/hyper-cmd-lib-net) · [hyper-cmd-lib-keys](https://github.com/utkarshpayal/hyper-cmd-lib-keys)
+**Tech:** Node.js, HyperDHT, JavaScript, Peer-to-Peer Networking
 
-</td></tr>
-<tr><td>
+### Dev Connect — VS Code Extension
 
-### 📊 LogSense — AI-powered observability platform
+Built a VS Code extension for securely sharing local development environments between peers.
 
-Turns raw application logs into meaningful insights. Drop the SDK into a Node.js app and get dashboards, traces and an AI agent you can question in plain English.
+- Expose local services directly from VS Code.
+- Connect to remote peer environments using connection keys.
+- Built on the Holesail peer-to-peer network.
 
-- 🤖 **"Ask your logs"** — AI agent with semantic search over logs (pgvector + Ollama)
-- 📈 **Dashboard** — log explorer, trace waterfall, pattern grouping, metrics and an active-users map
-- 📦 **Node.js SDKs** — Express middleware, redaction, batching and gzip
-- 📰 **Daily AI report** of your system's health, delivered to Discord
+**Tech:** JavaScript, VS Code API, Holesail
 
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?logo=typescript&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next.js-black?logo=next.js&logoColor=white)
-![Fastify](https://img.shields.io/badge/Fastify-000000?logo=fastify&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?logo=postgresql&logoColor=white)
-![Ollama](https://img.shields.io/badge/Ollama-000000?logo=ollama&logoColor=white)
+---
 
-**Repos:** [logsense-web](https://github.com/utkarshpayal/logsense-web) (dashboard) · [logsense-server](https://github.com/utkarshpayal/logsense-server) (API) · [logsense-latest-sdk](https://github.com/utkarshpayal/logsense-latest-sdk) · [logsense-sdk-node](https://github.com/utkarshpayal/logsense-sdk-node) (SDKs)
+## Professional Experience
 
-</td></tr>
-<tr><td>
+**Software Developer | Fiftyfive Technologies, Jaipur**  
+*September 2024 – Present*
 
-### 🔌 Dev Connect — share your localhost from VS Code
+- Develop and maintain scalable full-stack applications using React, Next.js, Node.js, and Express.
+- Own features end-to-end, from requirement analysis and implementation to testing and deployment.
+- Design and develop REST APIs with validation, error handling, and security best practices.
+- Build reusable UI components and optimise application performance.
+- Collaborate with cross-functional teams and stakeholders to deliver production-ready solutions.
 
-A Visual Studio Code extension that lets you share your local frontend, backend or database with anyone in the world — and connect to theirs — using just a connection key. No central server needed.
+**Software Developer | Holesail**  
+*February 2024 – August 2024*
 
-- 🚀 **Expose any host:port** straight from VS Code
-- 🔑 **Connect to a peer's localhost** with a connection key
-- 🌐 Built on **Holesail**'s peer-to-peer network
+- Developed decentralised applications using React and Node.js.
+- Contributed to peer-to-peer networking and communication features.
 
-![VS Code](https://img.shields.io/badge/VS_Code_Extension-0078D4?logo=visual%20studio%20code&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-323330?logo=javascript&logoColor=F7DF1E)
-![Holesail](https://img.shields.io/badge/Holesail-P2P-8A2BE2)
+---
 
-**Repo:** [dev-connect](https://github.com/utkarshpayal/dev-connect)
+## Technical Skills
 
-</td></tr>
-</table>
-
-## 💼 Experience
-
-**Software Developer — Fiftyfive Technologies, Jaipur** · *Sept 2024 – Present*
-- Build and scale full-stack web applications with React, Next.js, Node.js and Express for internal and client-facing platforms
-- Own the end-to-end feature lifecycle: requirement analysis, system design, development, testing and production deployment
-- Design REST APIs with validation, error handling and security best practices
-- Build reusable UI components with Tailwind CSS, Material UI and shadcn; optimise data fetching with React Query and Axios
-
-**Software Developer — Holesail** · *Feb 2024 – Aug 2024*
-- Developed decentralised web applications in a P2P architecture using Node.js and React
-- Contributed to core networking features enabling secure peer-to-peer communication
-
-## 🎓 Education
-
-**B.Tech, Computer Science & Engineering** — B.K. Birla Institute of Engineering and Technology, Pilani · *2020 – 2024* · CGPA **8.8 / 10**
-
-## 🏆 Achievements
-
-- **Performance Excellence Award (3x)** — for delivering high-impact features and strong technical ownership
-- **1st Position** — SIH Internal Hackathon 2023, Code Cubical Hackathon (2200+ teams)
-
-## 🌐 Socials
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/utkarsh-payal/)
-[![LeetCode](https://img.shields.io/badge/-LeetCode-FFA116?logo=LeetCode&logoColor=black)](https://leetcode.com/Utkarsh_Payal/)
-[![GeeksforGeeks](https://img.shields.io/badge/-GeeksforGeeks-0F9D58?logo=GeeksforGeeks&logoColor=white)](https://auth.geeksforgeeks.org/user/utkarshpayal/profile)
-
-## 🧩 More Projects
-| Project | What it is |
+| Category | Technologies |
 |---|---|
-| [zomato_clone](https://github.com/utkarshpayal/zomato_clone) | Zomato-style food app with live-stream and recipe-video features (React, Vite, Tailwind) |
-| [CodeSherlock](https://github.com/utkarshpayal/CodeSherlock) | GitHub profile explorer built on the GitHub API |
-| [PlatformGame](https://github.com/utkarshpayal/PlatformGame) | 2D platformer game in Java |
-| [Face-Recognation-Attendance-System](https://github.com/utkarshpayal/Face-Recognation-Attendance-System) | Python face-recognition attendance with Excel export |
-| [PortScanner](https://github.com/utkarshpayal/PortScanner) | Simple TCP port scanner in Java |
-| [PlagiarismChecker](https://github.com/utkarshpayal/PlagiarismChecker) | Python text-similarity plagiarism checker |
-| [BlogWlog](https://github.com/utkarshpayal/BlogWlog) | PHP + MySQL blogging platform with admin panel |
+| Languages | JavaScript, TypeScript, Java, Python |
+| Frontend | React, Next.js, React Native, Redux, Tailwind CSS, Material UI |
+| Backend | Node.js, Express.js, Fastify, REST APIs |
+| Databases | MongoDB, PostgreSQL, MySQL, Firebase |
+| Cloud & DevOps | AWS, Docker, GitHub Actions, Linux, CI/CD |
+| Tools | Git, Postman, Swagger, Jira, Figma |
+| Distributed Systems | HyperDHT, Hyperswarm, WebSockets, Peer-to-Peer Networking |
+| AI & Data | Ollama, pgvector, Semantic Search |
 
-## 💻 Tech Stack
+---
 
-**Languages**
+## Education
 
-![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
+**B.Tech – Computer Science and Engineering**  
+B.K. Birla Institute of Engineering and Technology, Pilani  
+2020 – 2024 | CGPA: 8.8/10
 
-**Frontend & Mobile**
+---
 
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-black?style=for-the-badge&logo=next.js&logoColor=white)
-![React Native](https://img.shields.io/badge/react_native-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
-![Expo](https://img.shields.io/badge/expo-1C1E24?style=for-the-badge&logo=expo&logoColor=white)
-![Redux](https://img.shields.io/badge/redux-%23593d88.svg?style=for-the-badge&logo=redux&logoColor=white)
-![React Query](https://img.shields.io/badge/-TanStack%20Query-FF4154?style=for-the-badge&logo=react%20query&logoColor=white)
-![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white)
-![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![MUI](https://img.shields.io/badge/MUI-%230081CB.svg?style=for-the-badge&logo=mui&logoColor=white)
-![shadcn/ui](https://img.shields.io/badge/shadcn%2Fui-000000?style=for-the-badge&logo=shadcnui&logoColor=white)
+## Achievements
 
-**Backend & Databases**
+- **Performance Excellence Award (3x)** – Recognised for technical contributions and delivery.
+- **1st Position** – SIH Internal Hackathon 2023.
+- **Code Cubical Hackathon** – Winner among 2,200+ participating teams.
 
-![Node.js](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
-![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB)
-![Fastify](https://img.shields.io/badge/fastify-%23000000.svg?style=for-the-badge&logo=fastify&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/mysql-%2300f.svg?style=for-the-badge&logo=mysql&logoColor=white)
-![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase)
-![Stripe](https://img.shields.io/badge/Stripe-626CD9?style=for-the-badge&logo=Stripe&logoColor=white)
-![Ollama](https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white)
+---
 
-**DevOps & Cloud**
+## Connect
 
-![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white)
-![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white)
-![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7)
-![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-
-**Tools**
-
-![Visual Studio Code](https://img.shields.io/badge/VSCode-0078D4?style=for-the-badge&logo=visual%20studio%20code&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-![Swagger](https://img.shields.io/badge/-Swagger-%23Clojure?style=for-the-badge&logo=swagger&logoColor=white)
-![Jira](https://img.shields.io/badge/jira-%230A0FFF.svg?style=for-the-badge&logo=jira&logoColor=white)
-![Trello](https://img.shields.io/badge/Trello-%23026AA7.svg?style=for-the-badge&logo=Trello&logoColor=white)
-![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white)
-![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white)
-![Microsoft Office](https://img.shields.io/badge/Microsoft_Office-D83B01?style=for-the-badge&logo=microsoft-office&logoColor=white)
-
-## 📊 GitHub Stats
-
-<p>
-  <img height="165" src="https://github-readme-stats-mu-dusky.vercel.app/api?username=utkarshpayal&show_icons=true&theme=radical&count_private=true&include_all_commits=true" alt="GitHub Stats" />
-  <img height="165" src="https://github-readme-stats-mu-dusky.vercel.app/api/top-langs/?username=utkarshpayal&layout=compact&theme=radical" alt="Top Languages" />
-</p>
-
-![GitHub Streak](https://streak-stats.demolab.com/?user=utkarshpayal&theme=radical)
-
-![Profile Views](https://komarev.com/ghpvc/?username=utkarshpayal&color=blueviolet)
+- [LinkedIn](https://www.linkedin.com/in/utkarsh-payal/)
+- [GitHub](https://github.com/utkarshpayal)
+- [Portfolio](https://utkarshpayal.netlify.app/)
+- [LeetCode](https://leetcode.com/Utkarsh_Payal/)
