@@ -275,7 +275,7 @@ B.K. Birla Institute of Engineering and Technology, Pilani
 
 <div align="center">
 
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=utkarshpayal&theme=github-compact&hide_border=true&area=true"/>
+  <img width="100%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=utkarshpayal&theme=github-compact&hide_border=true&area=true"/>
 
 </div>
 
