@@ -1,133 +1,225 @@
 
-# Utkarsh Payal
-**Full Stack Software Engineer | 2.5+ Years of Experience**
+<div align="center">
 
-Full Stack Software Engineer with 2.5+ years of experience building and deploying scalable web applications. Experienced in React, Next.js, TypeScript, Node.js, and cloud infrastructure, with hands-on expertise in system design, API development, and production deployments.
+# UTKARSH PAYAL
 
-- **Current Role:** Software Developer at Fiftyfive Technologies, Jaipur
-- **Core Expertise:** Full Stack Development, REST APIs, Distributed Systems, Cloud Infrastructure
-- **Currently Working On:** AI-powered observability and healthcare platforms
-- **Special Interests:** Peer-to-peer networking and decentralised systems
+### Full Stack Software Engineer · Distributed Systems · AI
 
-**Email:** utkarshpayal.dev@gmail.com  
-**Portfolio:** https://utkarshpayal.netlify.app/  
-**LinkedIn:** https://www.linkedin.com/in/utkarsh-payal/  
-**Resume:** [Download Resume](Resume.pdf)
+Building scalable applications, developer tools, and peer-to-peer systems.
+
+<br/>
+
+<a href="https://utkarshpayal.netlify.app">
+  <img src="https://img.shields.io/badge/Portfolio-Visit%20Website-6366F1?style=for-the-badge&logo=vercel&logoColor=white"/>
+</a>
+<a href="https://www.linkedin.com/in/utkarsh-payal/">
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin"/>
+</a>
+<a href="mailto:utkarshpayal.dev@gmail.com">
+  <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+<a href="Resume.pdf">
+  <img src="https://img.shields.io/badge/Resume-Download-16A34A?style=for-the-badge&logo=adobeacrobatreader&logoColor=white"/>
+</a>
+
+<br/><br/>
+
+<img src="https://komarev.com/ghpvc/?username=utkarshpayal&style=flat-square&color=6366F1&label=PROFILE+VIEWS"/>
+
+</div>
+
+---
+
+## About Me
+
+- 💼 Software Developer at **Fiftyfive Technologies**
+- ⚡ 2.5+ years building production-grade applications
+- 🧠 Interested in AI, distributed systems and P2P networking
+- 🚀 Building **The Nura Care** and **LogSense**
+- 🛠️ Focused on scalable architecture, backend engineering and cloud infrastructure
 
 ---
 
 ## Featured Projects
 
-### The Nura Care — Healthcare Technology Platform
-[Website](https://thenura.care)
+<table>
+<tr>
+<td width="50%" valign="top">
 
-Built a cross-platform healthcare ecosystem comprising a mobile application, backend infrastructure, clinician workspace, CMS, and website.
+### 🌸 The Nura Care
 
-- Developed mobile features for cycle tracking, AI assistance, health records, and consultations.
-- Implemented real-time communication using WebSockets and video calling.
-- Built REST APIs, authentication, notifications, and file management.
-- Managed AWS deployment and CI/CD infrastructure.
+**Healthcare Technology Platform**
 
-**Tech:** React Native, Expo, Node.js, Express, MongoDB, Firebase, AWS
+AI-powered women's healthcare ecosystem.
 
-### Hyperrcompute — Decentralised GPU Marketplace
+- Cross-platform mobile application
+- AI assistant and health tracking
+- Real-time chat and video consultations
+- Backend, CMS and clinician dashboard
 
-Built a peer-to-peer compute marketplace that enables users to share and access remote GPU resources.
+`React Native` `Node.js` `MongoDB` `AWS`
 
-- Developed isolated Docker-based compute environments.
-- Implemented browser-based terminal access using WebSockets and xterm.js.
-- Integrated peer-to-peer connectivity using HyperDHT and Holesail.
-- Built marketplace workflows, job scheduling, and Stripe payments.
+[Live Website ↗](https://thenura.care) · [Source ↗](https://github.com/utkarshpayal)
 
-**Tech:** React, TypeScript, Node.js, Docker, HyperDHT, Stripe
+</td>
+<td width="50%" valign="top">
 
-### LogSense — AI-Powered Observability Platform
+### ⚡ Hyperrcompute
 
-Developing an observability platform that transforms application logs into actionable insights.
+**Decentralised GPU Marketplace**
 
-- Built log exploration, tracing, metrics, and analytics dashboards.
-- Developed semantic log search using pgvector and Ollama.
-- Created Node.js SDKs with Express middleware, batching, and data redaction.
-- Implemented AI-generated system health reports.
+Peer-to-peer compute infrastructure.
 
-**Tech:** Next.js, TypeScript, Fastify, PostgreSQL, pgvector, Ollama
+- Remote GPU resource sharing
+- Isolated Docker environments
+- Browser-based terminal
+- P2P connectivity and payments
 
-### Holesail — Peer-to-Peer Networking
-[GitHub Repository](https://github.com/holesail/holesail)
+`TypeScript` `Node.js` `Docker` `HyperDHT`
 
-Contributed to an open-source peer-to-peer networking package for exposing local TCP and UDP services globally.
+[Source ↗](https://github.com/utkarshpayal/ComputeMesh)
 
-- Implemented peer-to-peer tunnelling using HyperDHT.
-- Enabled connectivity across NATs and firewalls without traditional port forwarding.
-- Used Holesail as the networking foundation for other projects.
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-**Tech:** Node.js, HyperDHT, JavaScript, Peer-to-Peer Networking
+### 📊 LogSense
 
-### Dev Connect — VS Code Extension
+**AI-Powered Observability**
 
-Built a VS Code extension for securely sharing local development environments between peers.
+Turn application logs into actionable insights.
 
-- Expose local services directly from VS Code.
-- Connect to remote peer environments using connection keys.
-- Built on the Holesail peer-to-peer network.
+- AI-powered log search
+- Tracing and analytics dashboards
+- Node.js SDKs
+- Automated health reports
 
-**Tech:** JavaScript, VS Code API, Holesail
+`Next.js` `Fastify` `PostgreSQL` `Ollama`
+
+[Dashboard ↗](https://github.com/utkarshpayal/logsense-web)
+
+</td>
+<td width="50%" valign="top">
+
+### 🌐 Holesail
+
+**Peer-to-Peer Networking**
+
+Open-source networking and tunnelling.
+
+- TCP/UDP tunnelling
+- NAT traversal
+- No traditional port forwarding
+- Powers other P2P projects
+
+`Node.js` `HyperDHT` `Networking`
+
+[GitHub ↗](https://github.com/holesail/holesail)
+
+</td>
+</tr>
+</table>
+
+<details>
+<summary><b>More Projects — Dev Connect and other experiments</b></summary>
+
+- [Dev Connect](https://github.com/utkarshpayal/dev-connect) — VS Code extension for sharing local development environments.
+- [CodeSherlock](https://github.com/utkarshpayal/CodeSherlock) — GitHub profile explorer.
+- [Zomato Clone](https://github.com/utkarshpayal/zomato_clone) — Food application with video features.
+
+</details>
 
 ---
 
-## Professional Experience
+## Tech Stack
 
-**Software Developer | Fiftyfive Technologies, Jaipur**  
-*September 2024 – Present*
+<div align="center">
 
-- Develop and maintain scalable full-stack applications using React, Next.js, Node.js, and Express.
-- Own features end-to-end, from requirement analysis and implementation to testing and deployment.
-- Design and develop REST APIs with validation, error handling, and security best practices.
-- Build reusable UI components and optimise application performance.
-- Collaborate with cross-functional teams and stakeholders to deliver production-ready solutions.
+**Frontend**
 
-**Software Developer | Holesail**  
-*February 2024 – August 2024*
+<img src="https://skillicons.dev/icons?i=react,nextjs,typescript,javascript,redux,tailwind,materialui"/>
 
-- Developed decentralised applications using React and Node.js.
-- Contributed to peer-to-peer networking and communication features.
+**Backend & Databases**
 
----
+<img src="https://skillicons.dev/icons?i=nodejs,express,fastify,mongodb,postgres,mysql,firebase"/>
 
-## Technical Skills
+**Cloud & DevOps**
 
-| Category | Technologies |
-|---|---|
-| Languages | JavaScript, TypeScript, Java, Python |
-| Frontend | React, Next.js, React Native, Redux, Tailwind CSS, Material UI |
-| Backend | Node.js, Express.js, Fastify, REST APIs |
-| Databases | MongoDB, PostgreSQL, MySQL, Firebase |
-| Cloud & DevOps | AWS, Docker, GitHub Actions, Linux, CI/CD |
-| Tools | Git, Postman, Swagger, Jira, Figma |
-| Distributed Systems | HyperDHT, Hyperswarm, WebSockets, Peer-to-Peer Networking |
-| AI & Data | Ollama, pgvector, Semantic Search |
+<img src="https://skillicons.dev/icons?i=aws,docker,linux,githubactions,git,vercel"/>
+
+**Other Technologies**
+
+<img src="https://skillicons.dev/icons?i=python,java,vscode,postman,figma"/>
+
+</div>
 
 ---
 
-## Education
+## GitHub Analytics
 
-**B.Tech – Computer Science and Engineering**  
+<div align="center">
+
+<img height="165" src="https://github-readme-stats-mu-dusky.vercel.app/api?username=utkarshpayal&show_icons=true&theme=tokyonight&hide_border=true&count_private=true"/>
+
+<img height="165" src="https://github-readme-stats-mu-dusky.vercel.app/api/top-langs/?username=utkarshpayal&layout=compact&theme=tokyonight&hide_border=true"/>
+
+<img width="95%" src="https://streak-stats.demolab.com/?user=utkarshpayal&theme=tokyonight&hide_border=true"/>
+
+</div>
+
+---
+
+## Experience & Education
+
+<details>
+<summary><b>💼 Professional Experience</b></summary>
+
+**Software Developer — Fiftyfive Technologies**  
+September 2024 – Present
+
+- Full-stack application development.
+- API design and backend engineering.
+- Production deployments and cloud infrastructure.
+- End-to-end feature ownership.
+
+**Software Developer — Holesail**  
+February 2024 – August 2024
+
+- Peer-to-peer application development.
+- Networking and decentralised communication.
+
+</details>
+
+<details>
+<summary><b>🎓 Education & Achievements</b></summary>
+
+**B.Tech — Computer Science & Engineering**  
 B.K. Birla Institute of Engineering and Technology, Pilani  
-2020 – 2024 | CGPA: 8.8/10
+2020–2024 · CGPA: 8.8/10
+
+**Achievements**
+- Performance Excellence Award — 3x
+- 1st Position — SIH Internal Hackathon 2023
+- Code Cubical Hackathon — Winner among 2,200+ teams
+
+</details>
 
 ---
 
-## Achievements
+<div align="center">
 
-- **Performance Excellence Award (3x)** – Recognised for technical contributions and delivery.
-- **1st Position** – SIH Internal Hackathon 2023.
-- **Code Cubical Hackathon** – Winner among 2,200+ participating teams.
+### Let's Build Something Great.
 
----
+Open to interesting engineering challenges and collaborations.
 
-## Connect
+<a href="https://github.com/utkarshpayal">
+  <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github"/>
+</a>
+<a href="https://www.linkedin.com/in/utkarsh-payal/">
+  <img src="https://img.shields.io/badge/LinkedIn-Let's%20Connect-0A66C2?style=for-the-badge&logo=linkedin"/>
+</a>
 
-- [LinkedIn](https://www.linkedin.com/in/utkarsh-payal/)
-- [GitHub](https://github.com/utkarshpayal)
-- [Portfolio](https://utkarshpayal.netlify.app/)
-- [LeetCode](https://leetcode.com/Utkarsh_Payal/)
+**© Utkarsh Payal**
+
+</div>
