@@ -5,7 +5,7 @@
 
 <div align="center">
 
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0F172A,50:172554,100:1E3A8A&height=190&section=header&text=UTKARSH%20PAYAL&fontSize=48&fontColor=FFFFFF&fontAlignY=42&desc=Full%20Stack%20Software%20Engineer%20%7C%20Product%20Builder&descSize=17&descAlignY=67&animation=fadeIn" />
+  <img width="100%" src="./Colorful%20Shapes%20Header%20Banner.png" alt="Utkarsh Payal — Full Stack Software Engineer" />
 
   <br/>
 
@@ -253,10 +253,10 @@ B.K. Birla Institute of Engineering and Technology, Pilani
 <div align="center">
 
   <a href="https://github.com/utkarshpayal">
-    <img width="49%" height="170" src="https://github-readme-stats-mu-dusky.vercel.app/api?username=utkarshpayal&show_icons=true&theme=github_dark&hide_border=true&hide_title=true&rank_icon=github&include_all_commits=true"/>
+    <img width="49%" height="170" src="https://github-readme-stats.vercel.app/api?username=utkarshpayal&show_icons=true&theme=github_dark&hide_border=true&hide_title=true&rank_icon=github&include_all_commits=true"/>
   </a>
   <a href="https://github.com/utkarshpayal">
-    <img width="49%" height="170" src="https://github-readme-stats-mu-dusky.vercel.app/api/top-langs/?username=utkarshpayal&layout=compact&theme=github_dark&hide_border=true&langs_count=6"/>
+    <img width="49%" height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=utkarshpayal&layout=compact&theme=github_dark&hide_border=true&langs_count=6"/>
   </a>
 
   <br/><br/>
@@ -287,7 +287,7 @@ B.K. Birla Institute of Engineering and Technology, Pilani
 
 <div align="center">
 
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0F172A,100:1E3A8A&height=90&section=footer"/>
+  ---
 
   **Building products. Solving problems. Engineering for scale.**
 
