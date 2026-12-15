@@ -1,268 +1,300 @@
 
-<!-- ===================================================== -->
-<!--                    PROFILE HEADER                     -->
-<!-- ===================================================== -->
+<!-- ====================================================== -->
+<!--                    PROFILE HEADER                      -->
+<!-- ====================================================== -->
 
 <div align="center">
 
-<img width="100%" height="180" src="https://capsule-render.vercel.app/api?type=rect&height=180&color=0:0F172A,50:172554,100:312E81&text=UTKARSH%20PAYAL&fontSize=48&fontColor=FFFFFF&fontAlignY=42&desc=SOFTWARE%20ENGINEER%20%7C%20FULL%20STACK%20%7C%20DISTRIBUTED%20SYSTEMS&descSize=13&descAlignY=66&animation=fadeIn"/>
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0F172A,50:172554,100:1E3A8A&height=190&section=header&text=UTKARSH%20PAYAL&fontSize=48&fontColor=FFFFFF&fontAlignY=42&desc=Full%20Stack%20Software%20Engineer%20%7C%20Product%20Builder&descSize=17&descAlignY=67&animation=fadeIn" />
 
-<br/>
+  <br/>
 
-<a href="https://utkarshpayal.netlify.app">
-<img src="https://img.shields.io/badge/PORTFOLIO-6366F1?style=for-the-badge&logo=vercel&logoColor=white"/>
-</a>
-<a href="https://www.linkedin.com/in/utkarsh-payal/">
-<img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-<a href="mailto:utkarsh12march2004@gmail.com">
-<img src="https://img.shields.io/badge/EMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-<a href="Resume.pdf">
-<img src="https://img.shields.io/badge/RESUME-16A34A?style=for-the-badge&logo=adobeacrobatreader&logoColor=white"/>
-</a>
-
-<br/><br/>
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=3000&pause=1000&color=818CF8&center=true&vCenter=true&width=650&lines=Building+Scalable+Web+Applications;Engineering+Distributed+Systems;Exploring+AI+%26+Intelligent+Platforms;Turning+Ideas+Into+Production+Software" alt="Typing headline"/>
-
-<br/>
-
-<img src="https://komarev.com/ghpvc/?username=utkarshpayal&style=flat-square&color=6366F1&label=PROFILE+VIEWS"/>
+  <a href="https://utkarshpayal.netlify.app/">
+    <img src="https://img.shields.io/badge/Portfolio-Visit%20Website-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white"/>
+  </a>
+  <a href="https://www.linkedin.com/in/utkarsh-payal/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
+  <a href="mailto:utkarsh12march2004@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+  </a>
+  <a href="https://github.com/utkarshpayal">
+    <img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
 
 </div>
 
----
+<br/>
 
-<!-- ===================================================== -->
-<!--                      ABOUT                            -->
-<!-- ===================================================== -->
+<!-- ====================================================== -->
+<!--                      ABOUT ME                          -->
+<!-- ====================================================== -->
 
 ## About Me
 
-Full Stack Software Engineer with **2.5+ years of experience** building production-grade applications and scalable systems.
+I'm a **Full Stack Software Engineer** focused on building scalable applications, backend systems, and products that solve real-world problems.
 
-- 💻 **Engineering:** React, Next.js, TypeScript, Node.js
-- ☁️ **Infrastructure:** AWS, Docker, CI/CD
-- 🌐 **Specialisation:** Peer-to-peer networking & distributed systems
-- 🤖 **Interests:** AI, observability & intelligent applications
+I enjoy working across the entire software development lifecycle — from system architecture and API design to frontend engineering, cloud deployment, and production optimization.
 
----
+- Building full-stack applications with the MERN ecosystem.
+- Designing scalable backend services and REST APIs.
+- Working with cloud infrastructure, Docker, and CI/CD.
+- Exploring AI integrations, intelligent systems, and developer tools.
+- Building products from concept to deployment.
 
-<!-- ===================================================== -->
-<!--                     PROJECTS                           -->
-<!-- ===================================================== -->
+**Currently focused on:** Full Stack Engineering, System Design, Cloud Infrastructure, and AI-powered applications.
 
-## Featured Work
+<br/>
 
-<table>
-<tr>
-<td width="50%" valign="top">
+<!-- ====================================================== -->
+<!--                    TECH STACK                          -->
+<!-- ====================================================== -->
 
-### 🌸 The Nura Care
-
-**Healthcare Technology Platform**
-
-AI-powered women's healthcare ecosystem.
-
-- Cross-platform mobile application
-- AI assistant and health tracking
-- Real-time chat and consultations
-- Backend, CMS and clinician workspace
-
-<img src="https://img.shields.io/badge/React_Native-20232A?logo=react&logoColor=61DAFB"/>
-<img src="https://img.shields.io/badge/Node.js-339933?logo=node.js&logoColor=white"/>
-<img src="https://img.shields.io/badge/AWS-232F3E?logo=amazonaws&logoColor=white"/>
-
-[Website ↗](https://thenura.care) · [Source ↗](https://github.com/utkarshpayal/period-buddy)
-
-</td>
-<td width="50%" valign="top">
-
-### ⚡ Hyperrcompute
-
-**Decentralised GPU Marketplace**
-
-Peer-to-peer compute infrastructure.
-
-- Remote GPU resource sharing
-- Isolated Docker environments
-- Browser-based terminal
-- P2P networking and payments
-
-<img src="https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white"/>
-<img src="https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white"/>
-<img src="https://img.shields.io/badge/HyperDHT-P2P-6366F1"/>
-
-[Backend ↗](https://github.com/utkarshpayal/ComputeMesh)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 📊 LogSense
-
-**AI-Powered Observability**
-
-Application logs transformed into actionable insights.
-
-- Semantic log search
-- Tracing and analytics
-- Node.js SDKs
-- AI-generated reports
-
-<img src="https://img.shields.io/badge/Next.js-000000?logo=next.js&logoColor=white"/>
-<img src="https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white"/>
-<img src="https://img.shields.io/badge/Ollama-000000?logo=ollama&logoColor=white"/>
-
-[Dashboard ↗](https://github.com/utkarshpayal/logsense-web)
-
-</td>
-<td width="50%" valign="top">
-
-### 🌐 Holesail
-
-**Peer-to-Peer Networking**
-
-Open-source networking and tunnelling.
-
-- TCP/UDP tunnelling
-- NAT traversal
-- No traditional port forwarding
-- Foundation for other P2P projects
-
-<img src="https://img.shields.io/badge/Node.js-339933?logo=node.js&logoColor=white"/>
-<img src="https://img.shields.io/badge/HyperDHT-P2P-6366F1"/>
-
-[Repository ↗](https://github.com/holesail/holesail)
-
-</td>
-</tr>
-</table>
-
-<details>
-<summary><b>Explore More Projects</b></summary>
-
-- [Dev Connect](https://github.com/utkarshpayal/dev-connect) — VS Code extension for sharing local development environments.
-- [CodeSherlock](https://github.com/utkarshpayal/CodeSherlock) — GitHub profile explorer.
-- [Zomato Clone](https://github.com/utkarshpayal/zomato_clone) — Food application with video features.
-
-</details>
-
----
-
-<!-- ===================================================== -->
-<!--                    TECHNOLOGIES                        -->
-<!-- ===================================================== -->
-
-## Technology Stack
+## Technical Skills
 
 <div align="center">
 
-**Frontend & Mobile**
+### Frontend Development
 
-<img src="https://skillicons.dev/icons?i=react,nextjs,typescript,javascript,reactnative,redux,tailwind,materialui&perline=8"/>
+<img src="https://skillicons.dev/icons?i=react,nextjs,typescript,javascript,redux,tailwind,html,css,materialui&perline=9" />
 
-<br/><br/>
+### Backend Development
 
-**Backend & Databases**
+<img src="https://skillicons.dev/icons?i=nodejs,express,nestjs,python,fastapi&perline=9" />
 
-<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,postgres,mysql,firebase&perline=8"/>
+### Databases & Infrastructure
 
-<br/><br/>
+<img src="https://skillicons.dev/icons?i=mongodb,postgres,firebase,redis,docker,aws,linux,nginx&perline=8" />
 
-**Cloud & DevOps**
+### Development Tools
 
-<img src="https://skillicons.dev/icons?i=aws,docker,linux,githubactions,git,vercel&perline=8"/>
-
-<br/><br/>
-
-**Programming & Tools**
-
-<img src="https://skillicons.dev/icons?i=python,java,vscode,postman,figma&perline=8"/>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,bash&perline=8" />
 
 </div>
 
+<br/>
+
+<!-- ====================================================== -->
+<!--                  FEATURED PROJECTS                      -->
+<!-- ====================================================== -->
+
+## Featured Projects
+
+### 01. The Nura Care
+
+**AI-Powered Women's Healthcare Platform**
+
+<a href="https://thenura.care">
+  <img width="100%" src="https://placehold.co/1200x350/172554/FFFFFF/png?text=THE+NURA+CARE+%7C+AI+HEALTHCARE+PLATFORM" alt="The Nura Care project banner"/>
+</a>
+
+An AI-powered healthcare platform designed to make menstrual and reproductive healthcare more accessible through cycle tracking, health insights, multilingual AI assistance, and doctor consultations.
+
+**Key Contributions**
+- Built the mobile application and backend architecture.
+- Implemented cycle tracking, symptom logging, and health records.
+- Integrated AI-powered conversational assistance.
+- Developed backend APIs and cloud deployment infrastructure.
+
+**Technology Stack**
+
+<img src="https://skillicons.dev/icons?i=react,nodejs,express,mongodb,firebase,aws&perline=8" />
+
+**Links:** [Live Website](https://thenura.care) · [Mobile App](https://github.com/utkarshpayal/period-buddy) · [Backend](https://github.com/utkarshpayal/period-buddy-be)
+
 ---
 
-<!-- ===================================================== -->
-<!--                   GITHUB ANALYTICS                     -->
-<!-- ===================================================== -->
+### 02. Hypercompute
 
-## GitHub Insights
+**Decentralized GPU Computing Marketplace**
+
+<a href="https://github.com/utkarshpayal/ComputeMesh">
+  <img width="100%" src="https://placehold.co/1200x350/111827/FFFFFF/png?text=HYPERCOMPUTE+%7C+DECENTRALIZED+GPU+MARKETPLACE" alt="Hypercompute project banner"/>
+</a>
+
+A decentralized computing marketplace designed to connect GPU providers with users who need distributed computing resources.
+
+**Key Contributions**
+- Developed backend services for compute resource management.
+- Worked on peer-to-peer communication architecture.
+- Integrated payment workflows.
+- Used containerization for compute workloads.
+
+**Technology Stack**
+
+<img src="https://skillicons.dev/icons?i=react,typescript,nodejs,docker&perline=8" />
+
+**Links:** [Backend Repository](https://github.com/utkarshpayal/ComputeMesh)
+
+---
+
+### 03. LogSense
+
+**AI-Powered Observability & Log Intelligence**
+
+<a href="https://github.com/utkarshpayal/logsense-web">
+  <img width="100%" src="https://placehold.co/1200x350/0F172A/FFFFFF/png?text=LOGSENSE+%7C+AI+OBSERVABILITY+PLATFORM" alt="LogSense project banner"/>
+</a>
+
+An observability platform focused on intelligent log analysis, monitoring, and AI-assisted debugging.
+
+**Key Contributions**
+- Developed the frontend monitoring dashboard.
+- Built backend services for log processing.
+- Integrated PostgreSQL and vector search capabilities.
+- Explored local LLM integration for intelligent log analysis.
+
+**Technology Stack**
+
+<img src="https://skillicons.dev/icons?i=nextjs,typescript,nodejs,postgres&perline=8" />
+
+**Links:** [Frontend](https://github.com/utkarshpayal/logsense-web) · [Backend](https://github.com/utkarshpayal/logsense-server)
+
+---
+
+### 04. Holesail
+
+**Peer-to-Peer TCP/UDP Tunnelling**
+
+<a href="https://github.com/holesail/holesail">
+  <img width="100%" src="https://placehold.co/1200x350/1E293B/FFFFFF/png?text=HOLESAIL+%7C+PEER+TO+PEER+NETWORKING" alt="Holesail project banner"/>
+</a>
+
+A peer-to-peer tunnelling solution that enables secure connectivity between systems without traditional port forwarding.
+
+**Key Contributions**
+- Worked with peer-to-peer networking concepts.
+- Explored TCP/UDP tunnelling.
+- Worked with Node.js and HyperDHT.
+
+**Technology Stack**
+
+<img src="https://skillicons.dev/icons?i=nodejs,javascript&perline=8" />
+
+**Links:** [GitHub Repository](https://github.com/holesail/holesail)
+
+---
+
+### 05. Dev Connect
+
+**VS Code Extension for Developer Collaboration**
+
+<a href="https://github.com/utkarshpayal/dev-connect">
+  <img width="100%" src="https://placehold.co/1200x350/172554/FFFFFF/png?text=DEV+CONNECT+%7C+DEVELOPER+COLLABORATION" alt="Dev Connect project banner"/>
+</a>
+
+A developer collaboration tool designed to simplify sharing local development environments.
+
+**Key Contributions**
+- Built a VS Code extension.
+- Worked on developer workflow integrations.
+- Focused on simplifying environment sharing.
+
+**Links:** [GitHub Repository](https://github.com/utkarshpayal/dev-connect)
+
+<br/>
+
+<!-- ====================================================== -->
+<!--                    EXPERIENCE                          -->
+<!-- ====================================================== -->
+
+## Professional Experience
+
+### Software Developer — Fiftyfive Technologies
+
+**Jaipur, India | September 2024 – Present**
+
+- Developing and maintaining full-stack applications.
+- Building scalable frontend and backend solutions.
+- Working with modern JavaScript technologies and cloud services.
+- Collaborating with teams and contributing to technical decisions.
+
+### Software Developer — Holesail
+
+**February 2024 – August 2024**
+
+- Contributed to peer-to-peer networking and tunnelling solutions.
+- Worked with Node.js and backend development.
+
+<br/>
+
+<!-- ====================================================== -->
+<!--                     EDUCATION                          -->
+<!-- ====================================================== -->
+
+## Education
+
+**B.Tech — Computer Science & Engineering**
+
+B.K. Birla Institute of Engineering and Technology, Pilani
+
+2020 – 2024 | CGPA: 8.8/10
+
+<br/>
+
+<!-- ====================================================== -->
+<!--                       AWARDS                            -->
+<!-- ====================================================== -->
+
+## Achievements
+
+- **Performance Excellence Award** — Received 3 times.
+- **Smart India Hackathon 2023** — 1st Position in Internal Hackathon.
+- **Code Cubical Hackathon** — Winner among 2,200+ teams.
+
+<br/>
+
+<!-- ====================================================== -->
+<!--                  GITHUB ANALYTICS                       -->
+<!-- ====================================================== -->
+
+## GitHub Analytics
 
 <div align="center">
 
-<a href="https://github.com/utkarshpayal">
-<img height="145" width="54%" src="https://github-readme-stats-mu-dusky.vercel.app/api?username=utkarshpayal&show_icons=true&theme=github_dark&hide_border=true&hide_title=true&rank_icon=github&include_all_commits=true&card_width=450"/>
-</a><a href="https://github.com/utkarshpayal">
-<img height="145" width="44%" src="https://github-readme-stats-mu-dusky.vercel.app/api/top-langs/?username=utkarshpayal&layout=compact&theme=github_dark&hide_border=true&card_width=350&langs_count=6"/>
-</a>
+  <a href="https://github.com/utkarshpayal">
+    <img width="49%" height="170" src="https://github-readme-stats-mu-dusky.vercel.app/api?username=utkarshpayal&show_icons=true&theme=github_dark&hide_border=true&hide_title=true&rank_icon=github&include_all_commits=true"/>
+  </a>
+  <a href="https://github.com/utkarshpayal">
+    <img width="49%" height="170" src="https://github-readme-stats-mu-dusky.vercel.app/api/top-langs/?username=utkarshpayal&layout=compact&theme=github_dark&hide_border=true&langs_count=6"/>
+  </a>
 
-<br/><br/>
+  <br/><br/>
 
-<img width="75%" src="https://streak-stats.demolab.com/?user=utkarshpayal&theme=github-dark-blue&hide_border=true&card_width=650"/>
+  <img width="75%" src="https://streak-stats.demolab.com/?user=utkarshpayal&theme=github-dark-blue&hide_border=true"/>
 
 </div>
 
----
+<br/>
 
-<!-- ===================================================== -->
-<!--                  EXPERIENCE & EDUCATION                -->
-<!-- ===================================================== -->
+<!-- ====================================================== -->
+<!--                    CONTRIBUTIONS                        -->
+<!-- ====================================================== -->
 
-<details>
-<summary><b>💼 Professional Experience</b></summary>
-
-**Software Developer — Fiftyfive Technologies**  
-*September 2024 – Present*
-
-- Full-stack application development.
-- REST API and backend engineering.
-- Production deployments and cloud infrastructure.
-- End-to-end feature ownership.
-
-**Software Developer — Holesail**  
-*February 2024 – August 2024*
-
-- Peer-to-peer application development.
-- Networking and decentralised communication.
-
-</details>
-
-<details>
-<summary><b>🎓 Education & Achievements</b></summary>
-
-**B.Tech — Computer Science & Engineering**  
-B.K. Birla Institute of Engineering and Technology, Pilani  
-2020–2024 · CGPA: 8.8/10
-
-**Achievements**
-- Performance Excellence Award — 3x
-- 1st Position — SIH Internal Hackathon 2023
-- Code Cubical Hackathon — Winner among 2,200+ teams
-
-</details>
-
----
-
-<!-- ===================================================== -->
-<!--                       FOOTER                           -->
-<!-- ===================================================== -->
+## Contribution Activity
 
 <div align="center">
 
-### Let's Build Something Meaningful.
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=utkarshpayal&theme=github-compact&hide_border=true&area=true"/>
 
-Open to interesting engineering challenges and collaborations.
+</div>
 
-<a href="https://utkarshpayal.netlify.app">
-<img src="https://img.shields.io/badge/EXPLORE%20MY%20PORTFOLIO-6366F1?style=for-the-badge&logo=googlechrome&logoColor=white"/>
-</a>
+<br/>
 
-<br/><br/>
+<!-- ====================================================== -->
+<!--                       FOOTER                            -->
+<!-- ====================================================== -->
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=75&color=0:0F172A,100:312E81&section=footer"/>
+<div align="center">
+
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0F172A,100:1E3A8A&height=90&section=footer"/>
+
+  **Building products. Solving problems. Engineering for scale.**
+
+  <br/>
+
+  <a href="https://utkarshpayal.netlify.app/">Portfolio</a> ·
+  <a href="https://www.linkedin.com/in/utkarsh-payal/">LinkedIn</a> ·
+  <a href="mailto:utkarsh12march2004@gmail.com">Email</a>
 
 </div>
